@@ -1,10 +1,10 @@
 Team 488 programs its robots using a model known as the "Command" pattern. 
 
 It roughly works like this:
-* A '''Robot''' is made out of [[#Subsystems|Subsystems]].
+* A '''Robot''' is made out of [[Programming-Robot-Architecture#Subsystems|Subsystems]].
 ** '''Subsystems''' have areas of responsibility. A robot might have a DriveSubsystem, an ArmSubsystem, a VisionSubsystem...
 ** Basically, every "thing" on the robot is contained by one '''Subsystem.'''
-* [[#Commands|Commands]] use '''Subsystems''' . One '''Subsystem''' will have many '''Commands''' that use it.
+* [[Programming-Robot-Architecture#Commands|Commands]] use '''Subsystems''' . One '''Subsystem''' will have many '''Commands''' that use it.
 ** RaiseArmCommand, LowerArmCommand, and StopArmCommand would all use the '''ArmSubsystem'''.
 ** '''Commands''' can use more than one '''Subsystem'''. You could have a RaiseArmAndDriveForwardCommand.
 * The '''Scheduler''' runs Commands on the robot, and handles conflicts. It decides what happens when somebody tries to run RaiseArmCommand and LowerArmCommand at the same time.
