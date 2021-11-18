@@ -1,4 +1,4 @@
-Now it's time to upgrade the DriveToOrientationCommandand from [[Curriculum challenge: Rotating to a target orientation]].
+Now it's time to upgrade the DriveToOrientationCommandand from [[Curriculum challenge ~ Rotating to a target orientation]].
 
 Creating the PID is much the same as in [[PID for Target Position]], so I'll leave you to figure out how to implement that here.
 
@@ -10,12 +10,12 @@ As you can imagine, we've had to deal with this before, and our solution is the 
 
 It's used as follows:
 
- <nowiki>
+<pre>
     @Override
     public void execute() {
         ContiguousHeading currentHeading = new ContiguousHeading(drive.gyro.getYaw());
         double difference = currentHeading.difference(goal);
- </nowiki>
+</pre>
 
 We're transforming the raw heading value into a ContiguousHeading, and then having that class handle all the "shortest difference" math for us. You can then feed that value into your PID, though you'll want to think through what your "goal" and "current" are.
 
@@ -34,7 +34,7 @@ Take whichever approach makes more sense to you. Or...
 
 It turns out this whole rotation thing is something we do a lot, so we even have something for this!
 
- <nowiki>
+<pre>
     DriveSubsystem drive;
     PIDManager pid;
     HeadingModule headingModule;
@@ -45,14 +45,14 @@ It turns out this whole rotation thing is something we do a lot, so we even have
         pid = pf.createPIDManager("Rotate");
         headingModule = clf.createHeadingModule(pid);
     }
- </nowiki>
+</pre>
 
- <nowiki>
+<pre>
     @Override
     public void execute() {
         double power = headingModule.calculateHeadingPower(goal);
         drive.tankDrive(-power, power);
     }
- </nowiki>
+</pre>
 
 Note - this code may not work in the visualizer, as in the Edu Project we did some things differently compared to the real robot.
