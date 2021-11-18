@@ -1,1 +1,3 @@
 Welcome to the XbotEdu-wiki wiki!
+
+[[ Java Robot Curriculum ]]
