@@ -1,4 +1,4 @@
-{{Note|'''Please don't skip any steps''' during this onboarding process, it always results in pain down the road as we try to figure out which steps you did/didn't do! If you run into any problems at all don't hesitate to reach out to other people on the programming team, we're here to help! }}
+'''Please don't skip any steps''' during this onboarding process, it always results in pain down the road as we try to figure out which steps you did/didn't do! If you run into any problems at all don't hesitate to reach out to other people on the programming team, we're here to help!
 
 =Account setup=
 Follow the instructions below to get accounts for the following services.
@@ -49,19 +49,18 @@ How to clone: [[Use SmartGit to clone]]
 For everybody else, you will want to clone our major repository:
 * https://github.com/Team488/TeamXbot2019
 
-{{Note|If you choose to *not* use SmartGit, then you must run the following after cloning the repository:
+'''''Note:''' If you choose to *not* use SmartGit, then you must run the following after cloning the repository:''
 <pre>
 git submodule init
 git submodule clone
 </pre>
-}}
 
 ==Installing/Updating to 2020 FRC Update Suite==
 ''It is recommended to uninstall any previous FRC related files according to the instructions''
 
 Go here and follow the instructions: http://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/frc-game-tools.html
 
-{{Note|The following may be out of date. Please check with your mentors!}}
+'''''Note:''' The following may be out of date. Please check with your mentors!''
 
 * Extract, enter the password for the zip: '''*$Robots&in#SPACE!!*''', and run the setup.exe
 * When installing the FRC 2019 Update Suite, you'll be prompted to put in your Full Name, Organization, and Serial Number. Enter in your name, then team488, and enter the Serial Key: '''B04P65042'''
@@ -72,7 +71,7 @@ Go here and follow the instructions: http://docs.wpilib.org/en/latest/docs/getti
 * Update in the National Instruments app when prompted.
 
 == Installing VSCode and support tools ==
-{{Note|It is easy to miss a step here, read the instructions carefully!}}
+'''''Note:''' It is easy to miss a step here, read the instructions carefully!''
 
 Go here: https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html
 # Follow the '''WPILib Installation Guide''' steps.
@@ -88,7 +87,7 @@ Go here: https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-
 
 == Opening the Project ==
 
-{{Note|'''Skip this step''' if you are doing the [[Java Robot Curriculum|curriculum]]}}
+'''''Note:''' '''Skip this step''' if you are doing the [[Home|curriculum]]''
 
 * Open VSCode 
 * Press File->Open Folder
