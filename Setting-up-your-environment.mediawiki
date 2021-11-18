@@ -19,12 +19,11 @@ A fork is a copy of a repository. Forking a repository allows you to freely expe
 ### Fetch all Heads and Tags (checked)
 
 
-{{Note|If you didn't use SmartGit to clone (eg. You used the command line, like a GitWizard), run the following commands:
+'''Note:''' If you didn't use SmartGit to clone (eg. You used the command line, like a GitWizard), run the following commands:
 <pre>
 git submodule init
 git submodule update
 </pre>
-}}
 
 === Open the Edu projects in VSCode ===
 
