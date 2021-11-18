@@ -29,7 +29,7 @@ After doing the Position challenge, write down your fastest times here!
 
 {| class="wikitable"
 !Name
-!# Of Loops
+!Number Of Loops
 |-
 |Nathan Louie
 |299
@@ -79,6 +79,6 @@ After doing the Position challenge, write down your fastest times here!
 |}
 
 == Next Steps ==
-Continue with the next curriculum challenge: [[Curriculum challenge: Rotating to a target orientation|Rotating to a target orientation]]
+Continue with the next curriculum challenge: [[Curriculum challenge ~ Rotating to a target orientation|Rotating to a target orientation]]
 
  
