@@ -38,4 +38,4 @@ How you achieve this is up to you, there are algorithms online you can research 
 [[images/Joystick Controller.png|thumb|We use Xbox and similar controllers for driving the robot]]
 
 == Next Steps ==
-Continue with the next curriculum challenge: [[Curriculum_challenge:_Moving_to_a_target_position|Moving to a target position]]
+Continue with the next curriculum challenge: [[Curriculum challenge: Moving to a target position|Moving to a target position]]

@@ -186,6 +186,6 @@ To deploy the code:
 
 == Next Steps ==
 
-Continue with the next curriculum challenge: [[Curriculum_challenge:_Altering_Tank_Drive|Altering Tank Drive]]
+Continue with the next curriculum challenge: [[Curriculum challenge: Altering Tank Drive|Altering Tank Drive]]
 
 [[Category:Curriculum]]

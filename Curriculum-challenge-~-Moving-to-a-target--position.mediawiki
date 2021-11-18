@@ -79,6 +79,6 @@ After doing the Position challenge, write down your fastest times here!
 |}
 
 == Next Steps ==
-Continue with the next curriculum challenge: [[Curriculum_challenge:_Rotating_to_a_target_orientation|Rotating to a target orientation]]
+Continue with the next curriculum challenge: [[Curriculum challenge: Rotating to a target orientation|Rotating to a target orientation]]
 
 [[Category:Curriculum]]
