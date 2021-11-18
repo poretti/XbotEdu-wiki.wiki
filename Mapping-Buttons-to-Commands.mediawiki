@@ -3,7 +3,7 @@ If you want a robot to do something when you press a button on a gamepad or joys
 
 In any project based on the Robot Template, a file called OperatorCommandMap.java already exists. This is where you will be creating the mapping. In a new project, it may look like the following:
 
- <nowiki>
+<pre>
 @Singleton
 public class OperatorCommandMap {
     
@@ -18,8 +18,7 @@ public class OperatorCommandMap {
     }
     
 }
-
- </nowiki>
+</pre>
 
 Let's break down what each important piece does.
 * The function name: setupMyCommands(). Typically, we have one method for each major robot component. For example, you can see how [https://github.com/Team488/TeamXbot2019/blob/master/Competition/src/main/java/competition/operator_interface/OperatorCommandMap.java in the 2019 code], we have methods like setupDriveCommands, setupGripperCommands, and setupElevatorCommands.
@@ -35,7 +34,7 @@ In the body of the method, we do a few things:
 == Provider<> and using the same command over and over ==
 You can run into a case where you need to use the same command multiple times. Perhaps you made a command called TurnToAnyAngleCommand, which needs to be given a goal angle, and you want to turn to 4 different directions. You could either do:
 
- <nowiki>
+<pre>
     @Inject
     public void setupTurningCommands(
         OperatorInterface operatorInterface,
@@ -54,11 +53,11 @@ You can run into a case where you need to use the same command multiple times. P
         operatorInterface.gamepad.getifAvailable(3).whenPressed(turnRight);
         operatorInterface.gamepad.getifAvailable(4).whenPressed(turnDown);
     }
- </nowiki>
+</pre>
 
 Or you could use the Provider<> as follows to create the commands "on-demand":
 
- <nowiki>
+<pre>
     @Inject
     public void setupTurningCommands(
         OperatorInterface operatorInterface,
@@ -69,4 +68,4 @@ Or you could use the Provider<> as follows to create the commands "on-demand":
         operatorInterface.gamepad.getifAvailable(3).whenPressed(turnProvider.get().SetGoal(0));
         operatorInterface.gamepad.getifAvailable(4).whenPressed(turnProvider.get().SetGoal(270));
     }
- <nowiki>
+</pre>
