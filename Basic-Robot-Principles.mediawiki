@@ -12,7 +12,7 @@ With the test class open (in our case, AObserveHowCommandsWork.java), click "Run
 
 note: you may need to wait a minute or two for the "Run Test" command to show up.
 
-[[TestClass.png|1000px]]
+[[images/TestClass.png|1000px]]
 
 It will run all the tests in that class. To run just one test at a time, scroll down to the specific test and click "Run Test"
 
