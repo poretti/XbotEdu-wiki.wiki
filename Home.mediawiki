@@ -40,5 +40,3 @@ This curriculum is meant to be a living program that continues to improve/evolve
 [https://opencv.org/ Open CV] - For those a bit interested into Vision Programming, you can check out this open source computer vision software
 
 [https://docs.wpilib.org/en/stable/ WPILib] - Documentation for WPILib, which we will be using on the robot
-
-[[Category:Curriculum]]

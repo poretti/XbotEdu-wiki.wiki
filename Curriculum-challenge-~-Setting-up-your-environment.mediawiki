@@ -34,6 +34,6 @@ git submodule update
 
 == Next Steps ==
 
-Continue with the next challenge: [[ Basic Robot Principles ]]
+Continue with the next challenge: [[ Curriculum challenge ~ Basic Robot Principles ]]
 
  

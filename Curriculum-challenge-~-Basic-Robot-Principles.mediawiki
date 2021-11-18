@@ -29,6 +29,6 @@ This test uses xbot.edubot.basic_understanding.ChatCommandThatEnds. You'll see a
 This test uses xbot.edubot.basic_understanding.CommandA and xbot.edubot.basic_understanding.CommandB. Both of these commands "require" xbot.edubot.basic_understanding.ExampleSubsystem, and so the scheduler prevents both of them from running at the same time; the command that starts later will "win."
 
 == Next Steps ==
-Continue with the next curriculum challenge: [[Curriculum:Tank Drive|Tank Drive]]
+Continue with the next curriculum challenge: [[Curriculum challenge ~ Tank Drive|Tank Drive]]
 
  
