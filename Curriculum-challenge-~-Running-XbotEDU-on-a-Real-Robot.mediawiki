@@ -29,7 +29,7 @@ It's time to put some code on an actual RoboRIO, instead of just running tests o
 == Getting a DriveSubsystem working ==
 The FRCRobotTemplate already has a DriveSubsystem.java, but it just has guesses for which ports are being used. In the version I'm looking at now, it's using ports 34, 35, 21, and 20. 
 
- <nowiki>
+<pre>
     @Inject
     public DriveSubsystem(CommonLibFactory factory, XPropertyManager propManager) {
         log.info("Creating DriveSubsystem");
@@ -38,7 +38,7 @@ The FRCRobotTemplate already has a DriveSubsystem.java, but it just has guesses 
         this.leftFollower = factory.createCANTalon(35);
         this.rightMaster = factory.createCANTalon(21);
         this.rightFollower = factory.createCANTalon(20);
- </nowiki>
+</pre>
 
 Your target, whether it's the Robox or a real robot, will likely have different numbers. If you're using the Robox, the numbers are labeled directly on the speed controllers. Choose any 4 speed controllers and use their numbers instead of the default ones.
 
@@ -53,15 +53,13 @@ This command is also considered the default command (check SubsystemDefaultComma
 
 Press CTRL+SHIFT+P. Type "wpilib: deploy robot code".
 Wait for the process to complete. Your output window should look something like this:
- <nowiki>
+<pre>
 BUILD SUCCESSFUL in 19s
 15 actionable tasks: 8 executed, 7 up-to-date
- </nowiki>
+</pre>
 
 == Enabling the Robot ==
 # Open the FRC Driver Station on your computer (should have already been installed during onboarding as part of the FRC Update Suite).
 # Click the gear icon on the left side of your screen, in that screen make the team number "488".
 # If you're using an actual robot, make sure your hand is hovering over the ENTER key. Pressing ENTER will disable the robot at anytime.
 # Enable the robot, and observe what happens.
-
- 
