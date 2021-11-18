@@ -1,5 +1,3 @@
- 
-
 == Introduction ==
 
 At this point you now have a basic robot that can be driven around with a set of 2 joysticks using tank drive. Next we're going to augment that basic drive system to support a whole range of new pieces of functionality.
