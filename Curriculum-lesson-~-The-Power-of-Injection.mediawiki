@@ -62,4 +62,4 @@ Now, in your tests, when you create the DriveSubsystem you can just give it a fa
 This is the basic idea behind injection (aka "putting things your class needs into it from outside") - if your class needs something, you ask somebody else to give it to you. This particular approach is often called Constructor Injection, since we put all the class dependencies in its constructor.
 
 You will see a lot more of this in the next step, [[Curriculum challenge: Upgrading Using the SeriouslyCommonLib|Upgrading Using the SeriouslyCommonLib]].
-[[Category:Curriculum]]
+ 

@@ -13,4 +13,4 @@ Now we combine the previous two lessons - turning to any angle using speed contr
 # Multiply that "how much" by some factor to turn it into a rotational speed goal (so 100% right might turn into -50 degrees/second right)
 # Take that speed goal and give it to your rotational speed I-only PID.
 
-[[Category:Curriculum]]
+ 

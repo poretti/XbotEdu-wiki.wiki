@@ -188,4 +188,4 @@ To deploy the code:
 
 Continue with the next curriculum challenge: [[Curriculum challenge: Altering Tank Drive|Altering Tank Drive]]
 
-[[Category:Curriculum]]
+ 

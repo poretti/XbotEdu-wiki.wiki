@@ -31,4 +31,4 @@ This test uses xbot.edubot.basic_understanding.CommandA and xbot.edubot.basic_un
 == Next Steps ==
 Continue with the next curriculum challenge: [[Curriculum:Tank Drive|Tank Drive]]
 
-[[Category:Curriculum]]
+ 

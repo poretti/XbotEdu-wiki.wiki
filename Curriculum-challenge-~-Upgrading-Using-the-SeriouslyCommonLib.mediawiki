@@ -5,4 +5,4 @@ Now, let's go back over our previous solutions, and upgrade them using the SCL (
 # [[PID for Target Position]]
 # [[PID and Heading for Target Orientation]]
 
-[[Category:Curriculum]]
+ 

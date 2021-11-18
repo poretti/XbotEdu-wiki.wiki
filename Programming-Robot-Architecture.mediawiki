@@ -37,4 +37,4 @@ Default Commands for Subsystems are specified in the <code>SubsystemDefaultComma
 == How tos ==
 * [[Programming: How to create a new subsystem | How to create a new subsystem]]
 
-[[Category:Curriculum]]
+ 

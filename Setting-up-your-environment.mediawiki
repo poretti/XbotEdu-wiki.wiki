@@ -36,4 +36,4 @@ git submodule update
 
 Continue with the next challenge: [[ Basic Robot Principles ]]
 
-[[Category:Curriculum]]
+ 
