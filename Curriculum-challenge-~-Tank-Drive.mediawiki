@@ -124,7 +124,7 @@ You won't need to modify any of the code in here, but you should know how to run
 *There will be a "Run Test"/"Debug Test" above public void, click "Run Test"
 *If output hasn't popped up, press CTRL ~ and click the Output tab, and click on "Tasks" on the far right and select Java Test Runner
 
-[[images/Tank drive.PNG|700px]]
+[[images/Tank_drive.png|700px]]
 
 These tests will not pass initially. It is your job to modify TankDriveWithJoysticksCommand and DriveSubsystem to make the tests pass.
 
@@ -186,6 +186,6 @@ To deploy the code:
 
 == Next Steps ==
 
-Continue with the next curriculum challenge: [[Curriculum challenge: Altering Tank Drive|Altering Tank Drive]]
+Continue with the next curriculum challenge: [[Curriculum challenge ~ Altering Tank Drive|Altering Tank Drive]]
 
  
