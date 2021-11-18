@@ -1,4 +1,4 @@
-As part of [[Curriculum challenge: Moving to a target position]], you wrote your own PD controller - something that decided how to drive based on 
+As part of [[Curriculum challenge ~ Moving to a target position]], you wrote your own PD controller - something that decided how to drive based on 
 # The <b>P</b>roportional error between you and the target (distance)
 # The <b>D</b>erivative (rate of change) of the error between the robot and the target (speed)
 
@@ -96,5 +96,3 @@ And most importantly, there are 15+ tests that run against the PIDManager every 
 Go ahead and run the LinearTestVisualizer to make sure everything works, and once you're ready, let's move on to the next lesson and upgrade rotation.
 
 '''note''': TurnLeft90DegreesCommand can be extended from the more general case DriveToOrientationCommand
-
- 
