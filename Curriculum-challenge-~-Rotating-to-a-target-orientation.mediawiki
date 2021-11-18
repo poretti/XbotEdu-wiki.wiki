@@ -1,9 +1,9 @@
 == How Orientation Works ==
-Read this to understand how we define rotation: [[Rotation and Position - Robot Coordinate Conventions]]
+Read this to understand how we define rotation: [[Rotation and Position ~ Robot Coordinate Conventions]]
 
 == Use Graphical Tests! == 
 
-[[images/Rotation-visualizer.png|thumb]]
+[[images/Rotation-visualizer.png]]
 
 Like the previous challenge, we have a nice visualizer that's easier to read/understand than reading hundreds of log statements.
 
